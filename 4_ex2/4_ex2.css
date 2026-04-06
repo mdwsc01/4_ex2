@@ -1,0 +1,16 @@
+h1 {
+    background-color:darkslategray;
+    color: white;
+    text-align: center;
+}
+
+p {
+    background-color:rgb(121, 202, 202);
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(23, 47, 47);
+    margin-right: 10px;
+}
